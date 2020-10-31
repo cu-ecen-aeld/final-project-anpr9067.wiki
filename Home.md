@@ -1,4 +1,3 @@
-# Project Overview
 # Overview
 The objective of the project is to create a server and client with a Beagle Bone Black. A client would be taking data from an accelerometer and sending data to the server.
 # Target Build System
