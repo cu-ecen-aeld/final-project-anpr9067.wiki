@@ -11,7 +11,7 @@ N/A
 # New Content
 We would be using Interprocess communication and Inter Board Communication.
 # Shared Material
-I might be using BeagleBone hardware patch for I2C T THE LINK https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support
+I might be using the BeagleBone hardware patch for I2C in the link https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support
 # Source Code Organization
 Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-5013/final-project-anpr9067-2
 
