@@ -16,8 +16,8 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :x: | Antara              | [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-anpr9067-2) |
-| Sprint 1     | :x: | Antara              | [Application setup](https://github.com/cu-ecen-5013/final-project-anpr9067) |
-| Sprint 1     | :x: | Antara              | [TBD]|
-| Sprint 2     | :x: | Antara              | [TBD]|
-| Sprint 2     | :x: | Antara              | [TBD]|
-| Sprint 3     | :x: | Antara              | [TBD]|
+| Sprint 1     | :x: | Antara              | [Integrating Accelerometer with beaglebone](https://github.com/cu-ecen-5013/final-project-anpr9067) |
+| Sprint 1     | :x: | Antara              | [Integrating Accelerometer with beaglebone]|
+| Sprint 2     | :x: | Antara              | [Socket programming creating client]|
+| Sprint 2     | :x: | Antara              | [Socket Programming Creating server]|
+| Sprint 3     | :x: | Antara              | [Data integrity check]|
