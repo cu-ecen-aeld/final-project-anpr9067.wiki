@@ -12,7 +12,7 @@ We are going to use two beagle bone black, an sd card, an i2C accelerometer, and
 # Open Source Project Used
 N/A
 # Previously discussed Content
-N/A
+I would be using Socket multithreading programming for this project.
 # New Content
 We would be using Interprocess communication and Inter Board Communication.
 # Shared Material
