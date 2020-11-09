@@ -15,7 +15,7 @@ Please use these status icons for the status column:
 # Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :red_circle: | Antara              | [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/2#issue-734140220) |
+| Sprint 1     | :heavy_plus_sign: | Antara              | [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-anpr9067-2/issues/2) |
 | Sprint 1     | :red_circle: | Antara              | [Integrating Accelerometer with beaglebone](https://github.com/cu-ecen-5013/final-project-anpr9067-2/issues/1) |
 | Sprint 1     | :red_circle: | Antara              | [Integrating Accelerometer with beaglebone data check](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/3)|
 | Sprint 2     | :x: | Antara              | [Socket programming creating client]|
