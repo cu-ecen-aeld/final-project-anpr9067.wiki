@@ -19,6 +19,6 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark: | Antara              | [Integrating Accelerometer with beaglebone](https://github.com/cu-ecen-5013/final-project-anpr9067-2/issues/1) |
 | Sprint 1     | :heavy_check_mark: | Antara              | [Integrating Accelerometer with beaglebone data check](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/3)|
 | Sprint 2     | :heavy_check_mark: | Antara              | [Fix Backlogs](https://github.com/cu-ecen-5013/final-project-anpr9067-2/issues/3)|
-| Sprint 2     | :heavy_plus_sign: | Antara              | [Socket programming creating client](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/4)|
-| Sprint 2     | :heavy_plus_sign: | Antara              | [Socket Programming Creating server](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/4)|
-| Sprint 3     | :red_circle: | Antara              | [Data integrity check](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/6#issue-748984241)|
+| Sprint 2     | :heavy_check_mark: | Antara              | [Socket programming creating client](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/4)|
+| Sprint 2     | :heavy_check_mark: | Antara              | [Socket Programming Creating server](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/4)|
+| Sprint 3     | :heavy_plus_sign: | Antara              | [Data integrity check](https://github.com/cu-ecen-5013/final-project-anpr9067/issues/6#issue-748984241)|
