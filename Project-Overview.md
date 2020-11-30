@@ -4,17 +4,17 @@ The objective of the project is to create a server and client with a Beagle Bone
 ![Block Diagram](https://github.com/cu-ecen-5013/final-project-anpr9067/blob/main/Diagram.jpg)
 
 # Target Build System
-This project would be built on buildroot.
+This project would be built on buildroot v2019.05.x
 # Hardware Platform
-We are going to use two beagle bone black, an sd card, an i2C accelerometer, and an ethernet cable. 
+I have used Beaglebone Black, LIS331 accelerometer, SD Card to boot up Linux image, and two ethernet cables. 
 # Open Source Project Used
 N/A
 # Previously discussed Content
-I would be using Socket multithreading programming for this project.
+I would be used Socket programming for this project, the client uses shared file and server checks for data integrity.
 # New Content
-We would be using Interprocess communication and Inter Board Communication.
+We would be using and Inter Board Communication.
 # Shared Material
-[I might be using the BeagleBone hardware patch for I2C](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support)
+[I would be using the BeagleBone hardware patch for I2C](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support)
 # Source Code Organization
 Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-5013/final-project-anpr9067-2
 
