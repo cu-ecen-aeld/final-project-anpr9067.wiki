@@ -1,7 +1,7 @@
 # Overview
 The objective of the project is to create a server and client with a Beagle Bone Black. A client would be taking data from an accelerometer and sending data to the server.
 
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-anpr9067/blob/main/BlockdiagramAESD.png)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-anpr9067/blob/main/Diagram.jpg)
 
 # Target Build System
 This project would be built on buildroot.
