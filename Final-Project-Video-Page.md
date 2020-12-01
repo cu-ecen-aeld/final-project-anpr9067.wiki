@@ -9,7 +9,6 @@ The video demonstrates:
 * Connect I2C on beaglebone board.
 * Connect Ethernet cable for server Board and client Board
 * ssh into client and server
-* Go through the code and logic
 
 ## Challenges
 My most difficult challenge when implementing this project were:
