@@ -3,7 +3,7 @@
 This page provides an overview of Antara's contribution to the AESD Final Project "Stability Detection System"
 
 # Video Outline
-See <TODO: insert link to video>
+See https://drive.google.com/drive/folders/1-9m4MvKha-HOReB6wq3A_4f2KxopQhT9
 
 The video demonstrates:
 * Connect I2C on beaglebone board.
@@ -12,14 +12,13 @@ The video demonstrates:
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Setting up buildroot took time
+* Creating working image from buildroot 2020.02.x had to move back to 2019.05.x
+* Had to research about Ethernet and gadget Ethernet.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* How commutation is established between two devices through ethernet
+* Use of i2c driver of beaglebone.
 
 
