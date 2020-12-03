@@ -3,7 +3,7 @@
 This page provides an overview of Antara's contribution to the AESD Final Project "Stability Detection System"
 
 # Video Outline
-See https://drive.google.com/drive/folders/1-9m4MvKha-HOReB6wq3A_4f2KxopQhT9
+See https://drive.google.com/folderview?id=1-9m4MvKha-HOReB6wq3A_4f2KxopQhT9
 
 The video demonstrates:
 * Connect I2C on beaglebone board.
